@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>作品大圖</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+.view-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+.full-image {
+  width: 92%;
+  max-width: 700px;
+  border-radius: 20px;
+  border: 6px solid #F3D55B;
+  display: block;
+  margin: 0 auto 20px auto;
+  object-fit: contain;
+}
+
+.work-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #4d3919;
+  margin-bottom: 20px;
+}
+
+.back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 999;
+  background: rgba(255, 234, 143, 0.7);
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-weight: bold;
+  color: #4d3919;
+  text-decoration: none;
+  border: 3px solid #F3D55B;
+  backdrop-filter: blur(5px);
+}
+
+.back-btn:hover {
+  background: rgba(255, 234, 143, 1);
+}
+
+@media screen and (max-width: 480px) {
+  .full-image {
+    width: 95%;
+  }
+  .back-btn {
+    padding: 10px 16px;
+    top: 12px;
+    left: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<a class="back-btn" href="../works.html">← back</a>
+
+<div class="view-container">
+
+  <div class="work-title">CMYK</div>
+
+  <img src="../image/halloween.png" class="full-image">
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<title>作品大圖</title>
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+/* 外框 */
+.view-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+/* 主標題 */
+.work-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #4d3919;
+  margin-bottom: 20px;
+}
+
+/* 返回按鈕 */
+.back-btn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 999;
+  background: rgba(255, 234, 143, 0.7);
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-weight: bold;
+  color: #4d3919;
+  text-decoration: none;
+  border: 3px solid #F3D55B;
+  backdrop-filter: blur(5px);
+}
+.back-btn:hover {
+  background: rgba(255, 234, 143, 1);
+}
+
+/* 主大圖（正常尺寸，不爆大） */
+.full-image {
+  width: 92%;
+  max-width: 700px;
+  border-radius: 20px;
+  border: 6px solid #F3D55B;
+  display: block;
+  margin: 0 auto 30px auto;
+  object-fit: contain;
+}
+
+/* 下方兩欄小圖 */
+.grid-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  padding: 0 10px;
+  justify-items: center;
+}
+
+/* 小圖樣式 */
+.grid-images img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 16px;
+  border: 4px solid #F3D55B;
+  object-fit: cover;
+}
+
+/* 手機 RWD */
+@media screen and (max-width: 480px) {
+  .grid-images {
+    grid-template-columns: 1fr;
+  }
+  .full-image {
+    width: 95%;
+  }
+  .back-btn {
+    padding: 10px 16px;
+    top: 12px;
+    left: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<a class="back-btn" href="../works.html">← back</a>
+
+<div class="view-container">
+  <div class="work-title">me and splatoon</div>
+
+  <!-- 主大圖 -->
+  <img src="../image/IMG_1521.png" class="full-image" alt="主作品">
+
+  <!-- 第二張大圖（與主大圖同大小、往下排） -->
+  <img src="../image/IMG_4073.jpg" class="full-image" alt="相關大圖">
+
+  <!-- 若之後還有其他小圖 → 放這裡 -->
+  <div class="grid-images">
+    <!-- 小圖放這邊 -->
+    <!-- <img src="../image/xxx.jpg"> -->
+  </div>
+
+</div>
+
+</body>
+</html>
